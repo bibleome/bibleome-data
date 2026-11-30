@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "release_tag": "data-v2026.12",
+  "generated_at": "2026-11-30T10:49:55Z",
+  "repository": "https://github.com/bibleome/bibleome-data",
+  "checksums_url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/SHA256SUMS",
+  "assets": {
+    "core_full": {
+      "filename": "bibleome-core-full.sqlite.gz",
+      "url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/bibleome-core-full.sqlite.gz",
+      "sha256": "fd1bb12fc7d08b6be7acd27e4eef6157fdbdbf2f5272aab9a60b59d5653e393f",
+      "size_bytes": 30317701,
+      "size_mb": 28.91,
+      "license": "Public Domain / CC BY 4.0 / CC BY-SA 4.0 (OpenGNT)",
+      "description": "Full 66-book SQLite database (4 core texts, morphology, lexicon, cross-refs, passages, metrics, signals, allusions, chiasms)",
+      "counts": {
+        "allusions": 78958,
+        "bibleml_signals": 84436,
+        "book_names": 132,
+        "books": 66,
+        "chiasms": 60,
+        "cross_refs": 344789,
+        "lexicon": 14197,
+        "passage_oia": 0,
+        "passages": 5883,
+        "term_collisions": 252,
+        "term_glosses": 55500,
+        "translations": 4,
+        "verse_metrics": 31002,
+        "verses": 93352,
+        "word_alignments": 0,
+        "words": 444787
+      }
+    },
+    "anchors": {
+      "filename": "bibleome-anchors.sqlite.gz",
+      "url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/bibleome-anchors.sqlite.gz",
+      "sha256": "9a87beab9eaaee24165bf511d7f5e56c8bdff77554c97706b214456140090364",
+      "size_bytes": 29662869,
+      "size_mb": 28.29,
+      "license": "CC BY 4.0",
+      "description": "Semantic verse anchor graph (1.28M links) and token-level word alignments (200k rows)",
+      "counts": {
+        "verse_anchors": 1222501,
+        "word_alignments": 212219
+      }
+    },
+    "translations_extra": {
+      "filename": "bibleome-translations-extra.pack.gz",
+      "url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/bibleome-translations-extra.pack.gz",
+      "sha256": "45317449f768029bc7bc3fc0ee76763a6544ecb32ec2eff2319f21b0abdf1870",
+      "size_bytes": 11612655,
+      "size_mb": 11.07,
+      "license": "Public Domain",
+      "description": "9 additional Public Domain translations (KJV, ASV, YLT, Darby, BBE, Webster, CUS, CHIUNL, LXX)",
+      "counts": {
+        "translations": 9,
+        "verses": 271775
+      }
+    },
+    "oia_zh": {
+      "filename": "bibleome-oia-zh.jsonl.gz",
+      "url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/bibleome-oia-zh.jsonl.gz",
+      "sha256": "dcd20dcc0bb66559c16ec14cdd388a5f232bdcf2ea97d61c0c7ff9e7ce31abac",
+      "size_bytes": 240620,
+      "size_mb": 0.23,
+      "license": "CC BY 4.0",
+      "description": "Citation-verified OIA Schema v1 passage study snapshots (zh-HK, rolling release)",
+      "counts": {
+        "records": 105
+      }
+    }
+  }
+}
