@@ -5,7 +5,7 @@
 
 Versioned, modular, self-verifying open datasets for the **[Bibleome](https://bibleome.org)** computational Bible engine.
 
-This repository keeps **zero large binary files in Git history**. All compressed SQLite snapshots, extra translation packs, and verified OIA JSONL streams are published as immutable **GitHub Release Assets** with SHA-256 verification and mirrored in Apache Parquet format for ML/NLP workflows.
+This repository keeps **zero large binary files in Git history**. All compressed SQLite snapshots, extra translation packs, and verified OIA JSONL streams are published as immutable **GitHub Release Assets** with SHA-256 verification and mirrored in Apache Parquet format on **[HuggingFace Datasets (`bibleome/bibleome-open-data`)](https://huggingface.co/datasets/bibleome/bibleome-open-data)** for ML/NLP workflows.
 
 ## Release Packages
 
