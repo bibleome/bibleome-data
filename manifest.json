@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release_tag": "data-v2026.12",
-  "generated_at": "2026-12-09T00:50:49Z",
+  "generated_at": "2026-12-11T13:41:31Z",
   "repository": "https://github.com/bibleome/bibleome-data",
   "checksums_url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/SHA256SUMS",
   "assets": {
@@ -61,13 +61,13 @@
     "oia_zh": {
       "filename": "bibleome-oia-zh.jsonl.gz",
       "url": "https://github.com/bibleome/bibleome-data/releases/download/data-v2026.12/bibleome-oia-zh.jsonl.gz",
-      "sha256": "28cd18f001643be4b7d1b6a966a3b6974a7fa7d6cc35852f5a4c4fdbbd33eb90",
-      "size_bytes": 2703665,
-      "size_mb": 2.58,
+      "sha256": "e231da4f4a8e5a95373c1d9e37be26050f06f86bc83954e407d5ab7efab4195d",
+      "size_bytes": 4153742,
+      "size_mb": 3.96,
       "license": "CC BY 4.0",
       "description": "Citation-verified OIA Schema v1 passage study snapshots (zh-HK, rolling release)",
       "counts": {
-        "records": 996
+        "records": 1305
       }
     }
   }
